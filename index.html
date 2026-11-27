@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY STUDY SPACE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>MY STUDY</h2>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="#study">STUDY</a>
+            <a href="#about">ABOUT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>MY STUDY SPACE</h1>
+            <p>나만의 공부 기록 공간</p>
+            <p>배운 내용을 기록하고 복습하며 성장하는 공간입니다.</p>
+            <button onclick="location.href='#study'">
+                공부 시작하기
+            </button>
+        </section>
+
+        <section id="study">
+            <h2>STUDY CATEGORY</h2>
+
+            <div class="category">
+
+                <a href="html.html" class="item">
+                    <h3>HTML / CSS</h3>
+                    <p>웹 페이지 구조와 디자인</p>
+                </a>
+
+                <a href="javascript.html" class="item">
+                    <h3>JavaScript</h3>
+                    <p>웹 프로그래밍</p>
+                </a>
+
+                <a href="java.html" class="item">
+                    <h3>Java</h3>
+                    <p>객체지향 프로그래밍</p>
+                </a>
+
+                <a href="python.html" class="item">
+                    <h3>Python</h3>
+                    <p>기초 문법과 실습</p>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="recent">
+            <h2>RECENT STUDY</h2>
+
+            <ul>
+                <li>JSON과 HTML 연결하기</li>
+                <li>JavaScript 이벤트 처리</li>
+                <li>Java 클래스와 상속</li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>ABOUT</h2>
+            <p>
+                이 웹사이트는 개인적으로 공부한 내용을
+                정리하고 기록하기 위해 제작한 홈페이지입니다.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>MY STUDY SPACE © 2026</p>
+    </footer>
+
+</body>
+</html>
