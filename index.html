@@ -5,12 +5,143 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MY STUDY SPACE</title>
-    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, "맑은 고딕", sans-serif;
+            background-color: #f5f6fa;
+            color: #333;
+        }
+
+        /* 상단 메뉴 */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background-color: #17243a;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #91baff;
+        }
+
+        /* 메인 영역 */
+        main {
+            width: 80%;
+            margin: 40px auto;
+        }
+
+        /* 소개 영역 */
+        .intro {
+            background-color: #e5edfc;
+            padding: 70px 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .intro h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            margin-bottom: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 7px;
+            background-color: #2457a7;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #173e7e;
+        }
+
+        /* 공부 카테고리 */
+        #study {
+            margin-top: 50px;
+        }
+
+        .category {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .item {
+            display: block;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 3px 10px #00000010;
+            transition: 0.2s;
+        }
+
+        .item:hover {
+            transform: translateY(-5px);
+        }
+
+        .item p {
+            margin-top: 10px;
+            color: #777;
+        }
+
+        /* 최근 공부 */
+        .recent, #about {
+            margin-top: 50px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        .recent ul {
+            margin: 20px;
+            line-height: 2;
+        }
+
+        /* 하단 영역 */
+        footer {
+            margin-top: 50px;
+            padding: 25px;
+            background-color: #17243a;
+            color: white;
+            text-align: center;
+        }
+    </style>
 </head>
+
 <body>
 
+    <!-- 상단 메뉴 -->
     <header>
         <h2>MY STUDY</h2>
+
         <nav>
             <a href="index.html">HOME</a>
             <a href="#study">STUDY</a>
@@ -19,15 +150,19 @@
     </header>
 
     <main>
+
+        <!-- 소개 영역 -->
         <section class="intro">
             <h1>MY STUDY SPACE</h1>
             <p>나만의 공부 기록 공간</p>
             <p>배운 내용을 기록하고 복습하며 성장하는 공간입니다.</p>
+
             <button onclick="location.href='#study'">
                 공부 시작하기
             </button>
         </section>
 
+        <!-- 공부 카테고리 -->
         <section id="study">
             <h2>STUDY CATEGORY</h2>
 
@@ -56,6 +191,7 @@
             </div>
         </section>
 
+        <!-- 최근 공부 내용 -->
         <section class="recent">
             <h2>RECENT STUDY</h2>
 
@@ -66,15 +202,19 @@
             </ul>
         </section>
 
+        <!-- 소개 -->
         <section id="about">
             <h2>ABOUT</h2>
+
             <p>
                 이 웹사이트는 개인적으로 공부한 내용을
                 정리하고 기록하기 위해 제작한 홈페이지입니다.
             </p>
         </section>
+
     </main>
 
+    <!-- 하단 -->
     <footer>
         <p>MY STUDY SPACE © 2026</p>
     </footer>
